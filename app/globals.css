@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --background: #fff7dd;
+  --foreground: #3b2413;
+  --butter: #f8c84e;
+  --custard: #ffeaa3;
+  --crust: #9c5a25;
+  --toast: #673819;
+  --ink: #3b2413;
+  --jade: #2f8f7c;
+  --stamp: #d94c3d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--background);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(255, 234, 163, 0.95), transparent 36rem),
+    linear-gradient(180deg, #fff7dd 0%, #ffeeb9 50%, #fffaf0 100%);
+  color: var(--foreground);
+  font-family: ui-rounded, "Avenir Next", "Nunito", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+label,
+input,
+textarea {
+  touch-action: manipulation;
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 22px;
+  background: #f7ebc1;
+}
+
+.quest-pin,
+.visited-pin {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 3px solid #fff7dd;
+  border-radius: 999px;
+  box-shadow: 0 8px 18px rgba(59, 36, 19, 0.28);
+  font-size: 20px;
+}
+
+.quest-pin img {
+  height: 28px;
+  width: 28px;
+  object-fit: contain;
+}
+
+.quest-pin {
+  background: #f8c84e;
+}
+
+.visited-pin {
+  background: #2f8f7c;
+}
+
+.bun-popup {
+  min-width: 190px;
+  color: #3b2413;
+}
+
+.bun-popup h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.bun-popup p {
+  margin: 4px 0;
+}
+
+.bun-popup button {
+  width: 100%;
+  margin-top: 8px;
+  border: 0;
+  border-radius: 999px;
+  background: #d94c3d;
+  color: white;
+  padding: 8px 10px;
+  font-weight: 800;
+}
+
+.passport-paper {
+  background:
+    linear-gradient(90deg, rgba(156, 90, 37, 0.07) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(156, 90, 37, 0.06) 1px, transparent 1px),
+    #fffaf0;
+  background-size: 18px 18px;
+}
